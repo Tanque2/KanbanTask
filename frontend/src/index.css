@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-muted text-foreground antialiased;
+    font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+
+    background-image: linear-gradient(180deg, hsl(214 95% 90%) 0%, hsl(212 100% 96%) 100%);
+    background-attachment: fixed;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid hsl(221 83% 48%);
+  outline-offset: 2px;
+}
